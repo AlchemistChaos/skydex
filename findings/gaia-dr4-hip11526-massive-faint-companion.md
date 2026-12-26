@@ -80,7 +80,7 @@ reported_to: "Prepared for AAS Research Notes (RNAAS); archived in v1.5.2 at htt
 
 ## Plain-language summary
 
-At `133.7-135.1 pc` (`G = 8.463`, Triangulum), **HIP 11526** (`HD 15305`, `Gaia DR4 131473694870545152`) is an F1-F2V gamma Doradus-like pulsator with a strong Hipparcos-Gaia proper-motion anomaly (HGCA `chi2 = 73,030`; Kervella et al. 2022, `180.3-sigma`). Fitting 52 Gaia DR4 AL transits, 23 radial velocities, and coordinate-specific Hipparcos-Gaia proper motions indicates a massive outer companion (`Delta chi2 = 9` floor `>= 1.868 Msun`, open tail to `4.2 Msun`), while variability-induced photocenter motion (`VIM`) restricts constant light to `< 0.0119` (`Delta G >= 4.80`, 3-sigma) at `52 yr`, leaving a dormant neutron star or mass-gap black hole, cool double white dwarf, or hybrid WD plus M-dwarf multiple viable for 2027 northern observations.
+At `133.7-135.1 pc` (`G = 8.463`, Triangulum), **HIP 11526** (`HD 15305`, `Gaia DR4 131473694870545152`; informal working name *Tian Xin*, "Celestial Heart," pending remnant confirmation) is an F1-F2V gamma Doradus-like pulsator with a strong Hipparcos-Gaia proper-motion anomaly (HGCA `chi2 = 73,030`; Kervella et al. 2022, `180.3-sigma`). Fitting 52 Gaia DR4 AL transits, 23 radial velocities, and coordinate-specific Hipparcos-Gaia proper motions indicates a massive outer companion (`Delta chi2 = 9` floor `>= 1.868 Msun`, open tail to `4.2 Msun`), while variability-induced photocenter motion (`VIM`) restricts constant light to `< 0.0119` (`Delta G >= 4.80`, 3-sigma) at `52 yr`, leaving a dormant neutron star or mass-gap black hole, cool double white dwarf, or hybrid WD plus M-dwarf multiple viable for 2027 northern observations.
 
 ## Methods
 
